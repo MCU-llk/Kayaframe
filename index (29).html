@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kayaframe | One-page websites for South African businesses, R2,500 once-off</title>
+<meta name="description" content="Kayaframe builds fast, mobile-first one-page websites for trades, clinics, shops and service businesses. R2,500 once-off, .co.za domain and SSL included, WhatsApp quote requests. Based in Pretoria, serving all of Gauteng.">
+<meta name="theme-color" content="#f8f4ec">
+<link rel="canonical" href="https://YOUR-DOMAIN.co.za/">
+<meta property="og:title" content="Kayaframe: a website that sends customers straight to your WhatsApp">
+<meta property="og:description" content="One-page websites for South African small businesses. R2,500 once-off, R0 per month.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 124 117'><rect x='-12' y='-12' width='124' height='117' rx='18' fill='%23f8f4ec'/><g fill='none' stroke='%231f2421' stroke-width='11.6'><path d='M27 93V50A23.2 23.2 0 0 1 73.5 50V93'/><path d='M27 87H5.8V5.8H94.2V87H73.5'/></g></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+<noscript><style>[data-aos]{opacity:1!important;transform:none!important}dialog.legal-d{display:block!important;position:static;margin:2rem auto!important;max-height:none!important}</style></noscript>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{
+ fontFamily:{serif:['"Bodoni Moda"','Georgia','serif'],display:['"Plus Jakarta Sans"','system-ui','sans-serif'],sans:['Inter','system-ui','sans-serif']},
+ colors:{ink:'#f8f4ec',panel:'#f1ebdf',raise:'#e9e1d2',line:'#ddd3c2',mist:'#1f2421',dim:'#625f58',gold:'#c85a32',amberd:'#c85a32',charcoal:'#1f2421',cy:'#0e7490',em:'#047857',night:'#1f2421'}
+}}}
+</script>
+<style type="text/tailwindcss">
+@layer components{
+ .btn{@apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-semibold transition duration-300 hover:-translate-y-0.5}
+ .btn-gold{@apply bg-charcoal text-white shadow-lg shadow-charcoal/20 hover:bg-[#333b37]}
+ .btn-ghost{@apply border border-line hover:border-cy/60 hover:bg-panel}
+ .h2{@apply font-serif text-4xl font-normal leading-[1.05] tracking-tight sm:text-5xl}
+ .mk{@apply mb-4 block text-sm text-dim}
+ .tag{@apply rounded-full border border-line px-4 py-2 text-sm text-dim transition duration-300 hover:-translate-y-1 hover:border-gold/60 hover:text-mist}
+ .circ{@apply mx-auto grid aspect-square w-full max-w-[300px] place-items-center rounded-full border border-line p-8 text-center transition duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_14px_44px_-16px_rgba(200,90,50,.3)]}
+ .q{@apply flex w-full items-center justify-between gap-4 py-5 text-left font-display text-lg font-semibold}
+}
+</style>
+<style>
+ body{background:#f8f4ec;color:#1f2421}
+ html{scroll-padding-top:5rem}
+ @media (prefers-reduced-motion:no-preference){html:not(.lenis){scroll-behavior:smooth}}
+ html.lenis,html.lenis body{height:auto}
+ .lenis.lenis-smooth{scroll-behavior:auto!important}
+ :focus-visible{outline:2px solid #22d3ee;outline-offset:3px;border-radius:6px}
+ .dots{background-image:radial-gradient(#cdbfa8 1.3px,transparent 1.3px);background-size:24px 24px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 30%,#000 10%,transparent 70%)}
+ .glow{background:radial-gradient(circle,rgba(200,90,50,.14),transparent 65%);filter:blur(30px)}
+ .wordmark{font-size:clamp(3.4rem,16.5vw,15rem);line-height:.85;letter-spacing:-.03em}
+ .acc{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+ .acc.open{grid-template-rows:1fr}
+ .acc>div{overflow:hidden}
+ .acc-btn[aria-expanded=true] .chev{transform:rotate(45deg)}
+ #device{transition:max-width .4s ease}
+ dialog.legal-d::backdrop{backdrop-filter:blur(3px)}
+ .legal h3{font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;margin:1.4rem 0 .3rem;font-size:1.02rem}
+ .legal p{color:#625f58;font-size:.92rem;line-height:1.65;margin:.45rem 0}
+ .ph{background:#fde68a;border-radius:.25rem;padding:0 .25em;color:#1f2421}
+ .chip{border:1px solid #ddd3c2;border-radius:9999px;padding:.55rem 1rem;font-size:.9rem;transition:all .25s}
+ .chip:hover{transform:translateY(-2px);border-color:#c85a32}
+ .chip[aria-pressed=true]{background:#1f2421;color:#fff;border-color:#1f2421}
+ .step{display:none}.step.show{display:block;animation:rise .45s both}
+ @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+ @media (prefers-reduced-motion:reduce){.step.show{animation:none}}
+ #qprev{transition:opacity .2s}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<header class="sticky top-0 z-40 border-b border-line/70 bg-ink/90 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+    <a href="#top" class="flex items-center gap-3" aria-label="Kayaframe home"><svg viewBox="0 0 100 93" class="h-7 w-auto text-charcoal" fill="none" stroke="currentColor" stroke-width="11.6" aria-hidden="true"><path d="M27 93V50A23.2 23.2 0 0 1 73.5 50V93"/><path d="M27 87H5.8V5.8H94.2V87H73.5"/></svg><span class="leading-none"><span class="block font-serif text-lg uppercase tracking-[.14em]">Kayaframe</span></span></a>
+    <nav class="hidden items-center gap-7 text-sm text-dim md:flex" aria-label="Main">
+      <a class="hover:text-mist" href="#included">What you get</a><a class="hover:text-mist" href="#demo">Live samples</a><a class="hover:text-mist" href="#pricing">Pricing</a><a class="hover:text-mist" href="#faq">FAQ</a><a class="hover:text-mist" href="#quote">Get a quote</a>
+    </nav>
+    <a data-wa="Hi Kayaframe, I'd like a website for my business." href="https://wa.me/27XXXXXXXXX" class="btn btn-gold !px-4 !py-2 text-sm">WhatsApp us</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="relative overflow-hidden">
+  <div class="dots pointer-events-none absolute inset-0" aria-hidden="true"></div>
+  <div class="glow pointer-events-none absolute left-1/2 top-0 h-[420px] w-[620px] -translate-x-1/2" aria-hidden="true"></div>
+  <div class="relative mx-auto max-w-6xl px-5 pt-10 md:pt-14">
+    <div class="relative flex justify-center">
+      <div class="relative h-[340px] w-[250px] rounded-[50%] border border-line bg-gradient-to-b from-raise/80 to-ink/0 p-8 pt-16 sm:h-[400px] sm:w-[290px]" aria-label="Example of a WhatsApp quote request">
+        <div class="rounded-2xl rounded-tl-sm bg-[#EAE5DC] p-3 text-xs leading-snug">Hi, I need a 40m palisade fence quoted in Centurion. Can someone come look this week?</div>
+        <div class="ml-auto mt-3 w-[85%] rounded-2xl rounded-tr-sm bg-[#D5E0D5] p-3 text-xs leading-snug text-night">Thursday morning works. What is the address?</div>
+      </div>
+      <a href="#demo" class="absolute right-[6%] top-[58%] hidden h-20 w-40 rotate-[-24deg] items-end justify-center rounded-t-full border border-line bg-panel/80 pb-2 text-xs font-semibold transition hover:border-gold sm:flex md:right-[24%]">Live demo</a>
+    </div>
+
+    <h1 class="wordmark relative z-10 -mt-24 text-center font-serif sm:-mt-36 md:-mt-48">Kayaframe</h1>
+
+    <div class="mt-12 grid items-start gap-8 border-t border-line pt-8 md:grid-cols-2">
+      <p class="font-serif text-2xl italic text-mist sm:text-3xl">Web development solutions specializing in website design.</p>
+      <div>
+        <p class="text-lg text-dim">We build clear, fast one-page websites for trades, clinics, shops and service businesses. Customers tap one button and a quote request lands in your WhatsApp. You pay R2,500 once.</p>
+        <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+          <a data-wa="Hi Kayaframe, I'd like a quote for a one-page website (R2,500 once-off)." href="https://wa.me/27XXXXXXXXX" class="btn btn-gold">Get my website on WhatsApp</a>
+          <a href="#demo" class="btn btn-ghost">See live samples</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="h-20"></div>
+</section>
+
+<!-- WHO -->
+<section class="border-t border-line/70 bg-panel/50">
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:grid-cols-[1fr_1.2fr]">
+    <div data-aos="fade-up"><h2 class="h2">Built for trades and service businesses that quote by WhatsApp</h2></div>
+    <div data-aos="fade-up" data-aos-delay="100">
+      <p class="text-dim">Plain language and no unnecessary extras. If customers find you on their phones and you quote by WhatsApp, this is built for you.</p>
+      <ul class="mt-6 flex flex-wrap gap-2">
+        <li class="tag">Solar installers</li><li class="tag">Fencing and palisade</li><li class="tag">HVAC technicians</li><li class="tag">Borehole drillers</li><li class="tag">Electricians</li><li class="tag">Contractors</li><li class="tag">Workshops</li><li class="tag">Clinics</li><li class="tag">Shops</li><li class="tag">Service businesses</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE CIRCLES -->
+<section class="mx-auto max-w-6xl px-5 py-20 text-center">
+  <h2 data-aos="fade-up" class="h2 mx-auto max-w-2xl">The offer in three figures</h2>
+  <div class="mt-12 grid items-center gap-6 md:grid-cols-3">
+    <div data-aos="fade-up" class="circ"><div><p class="font-serif text-5xl text-amberd">R2,500</p><p class="mt-2 text-sm text-dim">once-off, everything included</p></div></div>
+    <div data-aos="fade-up" data-aos-delay="100" class="circ md:scale-110"><div><p class="font-serif text-6xl text-cy">R0</p><p class="mt-2 text-sm text-dim">per month. No retainer, no surprise hosting fees</p></div></div>
+    <div data-aos="fade-up" data-aos-delay="200" class="circ"><div><p class="font-serif text-5xl text-em">24h</p><p class="mt-2 text-sm text-dim">to a working draft, about</p></div></div>
+  </div>
+</section>
+
+<!-- INCLUDED -->
+<section id="included" class="border-y border-line/70 bg-panel/50">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <h2 data-aos="fade-up" class="h2 max-w-2xl">Everything needed to get found and contacted</h2>
+    <ul data-aos="fade-up" class="mt-10 divide-y divide-line border-y border-line">
+      <li class="grid gap-2 py-6 md:grid-cols-[1fr_1.4fr] md:gap-10"><h3 class="flex items-center gap-3 font-display text-lg font-bold">Mobile-first design</h3><p class="text-dim">Built for the phone in your customer's hand first, then made to look good on a laptop too.</p></li>
+      <li class="grid gap-2 py-6 md:grid-cols-[1fr_1.4fr] md:gap-10"><h3 class="flex items-center gap-3 font-display text-lg font-bold">1-tap WhatsApp quotes</h3><p class="text-dim">One button opens WhatsApp with the message already typed. No long forms to fill in.</p></li>
+      <li class="grid gap-2 py-6 md:grid-cols-[1fr_1.4fr] md:gap-10"><h3 class="flex items-center gap-3 font-display text-lg font-bold">.co.za domain and DNS</h3><p class="text-dim">A proper South African web address, registered in your name and connected for you.</p></li>
+      <li class="grid gap-2 py-6 md:grid-cols-[1fr_1.4fr] md:gap-10"><h3 class="flex items-center gap-3 font-display text-lg font-bold">HTTPS / SSL security</h3><p class="text-dim">The padlock shows in the browser, so customers never see a "Not Secure" warning.</p></li>
+      <li class="grid gap-2 py-6 md:grid-cols-[1fr_1.4fr] md:gap-10"><h3 class="flex items-center gap-3 font-display text-lg font-bold">Google Business Profile link</h3><p class="text-dim">Your site and your Google listing point to each other, so searchers can trust and reach you.</p></li>
+      <li class="grid gap-2 py-6 md:grid-cols-[1fr_1.4fr] md:gap-10"><h3 class="flex items-center gap-3 font-display text-lg font-bold">About 24-hour turnaround</h3><p class="text-dim">Send your details and photos. A working draft comes back in about a day.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section id="demo" class="mx-auto max-w-6xl px-5 py-20">
+  <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+    <div><h2 data-aos="fade-up" class="h2 max-w-xl">Try a real Kayaframe site before you pay anything</h2><p class="mt-4 max-w-xl text-dim">Pick a sample, switch between phone and desktop, and tap the quote button.</p></div>
+    <div class="flex gap-2" role="group" aria-label="Preview size">
+      <button data-dev="phone" aria-pressed="true" class="dev inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm font-semibold">Phone</button>
+      <button data-dev="desktop" aria-pressed="false" class="dev inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm font-semibold">Desktop</button>
+    </div>
+  </div>
+  <div class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Choose a sample site">
+    <button data-smp="samples/panelbeater.html" data-name="Panelbeater" aria-pressed="true" class="smp rounded-full border border-line px-4 py-2 text-sm font-semibold transition">Panelbeater</button>
+    <button data-smp="samples/workshop.html" data-name="Auto workshop" aria-pressed="false" class="smp rounded-full border border-line px-4 py-2 text-sm font-semibold transition">Auto workshop</button>
+    <button data-smp="https://test-site-c2t.pages.dev/" data-name="Original demo" aria-pressed="false" class="smp rounded-full border border-line px-4 py-2 text-sm font-semibold transition">Original demo</button>
+  </div>
+  <div data-aos="fade-up" class="mt-4 rounded-3xl border border-line bg-panel p-3 sm:p-4">
+    <div class="mb-3 flex items-center justify-between gap-3 rounded-full bg-ink px-4 py-2 text-xs text-dim">
+      <span class="flex items-center gap-2"><span id="demoHost">samples/panelbeater.html</span></span>
+      <a id="demoOpen" href="samples/panelbeater.html" target="_blank" rel="noopener" class="inline-flex items-center gap-1 font-semibold text-cy hover:underline">Open in new tab</a>
+    </div>
+    <div id="device" class="mx-auto max-w-[375px]">
+      <div id="ph" class="grid h-[560px] place-items-center rounded-2xl bg-gradient-to-br from-raise to-ink text-center"><div class="px-6"><p id="phTitle" class="font-serif text-2xl">Panelbeater sample</p><button id="load" class="btn btn-gold mt-5">Load live preview</button></div></div>
+      <iframe id="frame" title="Kayaframe live sample site" class="hidden h-[560px] w-full rounded-2xl bg-white" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="border-y border-line/70 bg-panel/50">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <h2 data-aos="fade-up" class="h2">From WhatsApp message to live website</h2>
+    <ol class="mt-12 grid gap-10 md:grid-cols-3">
+      <li data-aos="fade-up" class="border-t border-gold pt-5"><span class="font-serif text-5xl text-amberd">1</span><h3 class="mt-3 font-display text-lg font-bold">Message us</h3><p class="mt-2 text-sm text-dim">Tell us your trade, your area and send any photos. We reply with next steps.</p></li>
+      <li data-aos="fade-up" data-aos-delay="100" class="border-t border-cy pt-5"><span class="font-serif text-5xl text-cy">2</span><h3 class="mt-3 font-display text-lg font-bold">Pay the 50% deposit</h3><p class="mt-2 text-sm text-dim">We build and send a draft in about 24 hours. Two revision rounds are included.</p></li>
+      <li data-aos="fade-up" data-aos-delay="200" class="border-t border-em pt-5"><span class="font-serif text-5xl text-em">3</span><h3 class="mt-3 font-display text-lg font-bold">Approve and go live</h3><p class="mt-2 text-sm text-dim">Happy? Pay the other 50% and your site goes live on your own .co.za address.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="mx-auto max-w-6xl px-5 py-20">
+  <h2 data-aos="fade-up" class="h2">Pay once. Own it.</h2>
+  <div class="mt-10 grid gap-10 md:grid-cols-2">
+    <div data-aos="fade-up">
+      <p class="font-serif text-7xl text-amberd">R2,500</p>
+      <p class="mt-2 text-dim">once-off. R0 per month. 50% to start, 50% once approved and live.</p>
+      <ul class="mt-6 divide-y divide-line border-y border-line text-sm">
+        <li class="py-2.5">Custom mobile-first design</li>
+        <li class="py-2.5">1-tap WhatsApp quote routing</li>
+        <li class="py-2.5">.co.za domain registration and DNS setup</li>
+        <li class="py-2.5">Full HTTPS / SSL security</li>
+        <li class="py-2.5">Google Business Profile link</li>
+        <li class="py-2.5">About 24-hour turnaround</li>
+      </ul>
+      <a data-wa="Hi Kayaframe, I'm ready to start. Please send the details for the R2,500 website." href="https://wa.me/27XXXXXXXXX" class="btn btn-gold mt-8">Start on WhatsApp</a>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="100" class="space-y-8">
+      <div class="grid grid-cols-2 gap-3 text-sm">
+        <div class="rounded-2xl border border-em/40 bg-em/5 p-4"><p class="font-semibold text-em">Kayaframe</p><p class="mt-1 text-dim">R2,500 once. R0 per month. No annual hosting fee.</p></div>
+        <div class="rounded-2xl border border-line p-4"><p class="font-semibold">Typical agency</p><p class="mt-1 text-dim">Upfront fee plus R1,100+ every year.</p></div>
+      </div>
+      <div class="border-t border-line pt-6"><h3 class="font-display text-lg font-bold">Changes after launch</h3><p class="mt-2 text-sm text-dim">Your build includes two revision rounds before go-live. After launch, small edits are a flat fee quoted upfront and bigger additions are quoted per job. Nothing starts until you agree the price.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="border-t border-line/70 bg-panel/50">
+  <div class="mx-auto max-w-3xl px-5 py-20">
+    <h2 data-aos="fade-up" class="h2">Frequently asked questions</h2>
+    <div data-aos="fade-up" class="mt-8 divide-y divide-line border-y border-line">
+      <div><button class="acc-btn q" aria-expanded="false" aria-controls="a1">Is it really R0 per month?<i data-lucide="plus" class="chev h-5 w-5 shrink-0 text-amberd transition duration-300"></i></button><div id="a1" class="acc"><div><p class="pb-5 text-dim">Yes. R2,500 is a once-off build and there is no monthly retainer. You only pay again if you ask for changes after launch.</p></div></div></div>
+      <div><button class="acc-btn q" aria-expanded="false" aria-controls="a2">What about my .co.za domain?<i data-lucide="plus" class="chev h-5 w-5 shrink-0 text-amberd transition duration-300"></i></button><div id="a2" class="acc"><div><p class="pb-5 text-dim">We register it in your name and connect it to your site. If it needs renewing later, the registrar's fee is passed on at cost with no markup, and we tell you the date upfront.</p></div></div></div>
+      <div><button class="acc-btn q" aria-expanded="false" aria-controls="a3">How do the deposit and balance work?<i data-lucide="plus" class="chev h-5 w-5 shrink-0 text-amberd transition duration-300"></i></button><div id="a3" class="acc"><div><p class="pb-5 text-dim">You pay 50% (R1,250) to start. You review the draft on your own phone, and once you approve it and it is live, you pay the other 50%.</p></div></div></div>
+      <div><button class="acc-btn q" aria-expanded="false" aria-controls="a4">Is the 24-hour delivery real?<i data-lucide="plus" class="chev h-5 w-5 shrink-0 text-amberd transition duration-300"></i></button><div id="a4" class="acc"><div><p class="pb-5 text-dim">You get a working draft in about a day once we have your details and photos. Going live depends on how quickly you approve it and how fast the domain is registered.</p></div></div></div>
+      <div><button class="acc-btn q" aria-expanded="false" aria-controls="a5">Will customers find me on Google?<i data-lucide="plus" class="chev h-5 w-5 shrink-0 text-amberd transition duration-300"></i></button><div id="a5" class="acc"><div><p class="pb-5 text-dim">Your site is fast, secure and written in plain words about your services and areas, and it links to your Google Business Profile. Rankings depend on competition and take time, so we never promise a position.</p></div></div></div>
+      <div><button class="acc-btn q" aria-expanded="false" aria-controls="a6">Why only one page?<i data-lucide="plus" class="chev h-5 w-5 shrink-0 text-amberd transition duration-300"></i></button><div id="a6" class="acc"><div><p class="pb-5 text-dim">For most small businesses, one clear page works better than five thin ones. Customers see who you are, what you do and how to reach you without hunting.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE BUILDER -->
+<section id="quote" class="border-t border-line/70 bg-panel/50">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <h2 data-aos="fade-up" class="h2 max-w-2xl">Build your WhatsApp message in four steps</h2>
+    <p class="mt-4 max-w-xl text-dim">No forms to fill in. Choose your options and your message is written for you, then send it to Kayaframe on WhatsApp.</p>
+    <p class="mt-3 max-w-xl font-semibold text-mist">Based in Pretoria, serving all of Gauteng.</p>
+    <div class="mt-10 grid gap-8 md:grid-cols-[1.1fr_.9fr]">
+      <div class="space-y-7">
+        <div class="step show" data-step="1"><p id="ql1" class="font-display text-lg font-bold">1. What do you do?</p><div class="mt-3 flex flex-wrap gap-2" role="group" aria-labelledby="ql1" data-q="trade"></div></div>
+        <div class="step" data-step="2"><p id="ql2" class="font-display text-lg font-bold">2. Where do you work?</p><div class="mt-3 flex flex-wrap gap-2" role="group" aria-labelledby="ql2" data-q="area"></div></div>
+        <div class="step" data-step="3"><p id="ql3" class="font-display text-lg font-bold">3. What do you need?</p><div class="mt-3 flex flex-wrap gap-2" role="group" aria-labelledby="ql3" data-q="need"></div></div>
+        <div class="step" data-step="4"><label for="qname" class="font-display text-lg font-bold">4. What should I call you? <span class="text-sm font-normal text-dim">(optional)</span></label><input id="qname" type="text" maxlength="40" autocomplete="given-name" placeholder="Your first name" class="mt-3 w-full rounded-full border border-line bg-ink px-5 py-3 outline-none transition focus:border-charcoal"></div>
+      </div>
+      <div class="order-first md:order-none md:sticky md:top-24 md:self-start">
+        <div class="rounded-3xl border border-line bg-ink p-4 shadow-xl shadow-charcoal/10">
+          <div class="flex items-center gap-3 border-b border-line pb-3">
+            <span class="grid h-9 w-9 place-items-center rounded-full bg-[#EAE5DC] text-charcoal"><svg viewBox="0 0 100 93" class="h-4 w-auto" fill="none" stroke="currentColor" stroke-width="12" aria-hidden="true"><path d="M27 93V50A23.2 23.2 0 0 1 73.5 50V93"/><path d="M27 87H5.8V5.8H94.2V87H73.5"/></svg></span>
+            <div class="text-sm"><p class="font-semibold">Kayaframe</p><p class="text-xs text-dim">Web design studio</p></div>
+          </div>
+          <div class="mt-4 min-h-[110px]" aria-live="polite">
+            <div id="qprev" class="ml-auto max-w-[92%] rounded-2xl rounded-tr-sm bg-[#D5E0D5] p-3 text-sm leading-snug">Your message will appear here as you choose.</div>
+            <p class="mt-1 flex items-center justify-end gap-1 text-[11px] text-dim">Ready to send</p>
+          </div>
+          <a id="qsend" href="#quote" aria-disabled="true" class="btn btn-gold mt-4 w-full pointer-events-none opacity-50">Send on WhatsApp</a>
+          <button id="qreset" type="button" class="mt-3 w-full text-center text-xs text-dim underline underline-offset-4 hover:text-mist">Start over</button>
+          <p class="mt-3 text-center text-xs text-dim">Nothing is stored. Your choices only build the message, and WhatsApp opens with it ready to send.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="relative overflow-hidden">
+  <div class="glow pointer-events-none absolute left-1/2 top-0 h-[360px] w-[560px] -translate-x-1/2" aria-hidden="true"></div>
+  <div class="relative mx-auto max-w-6xl px-5 py-24 text-center">
+    <h2 data-aos="fade-up" class="h2 mx-auto max-w-3xl !text-5xl sm:!text-6xl">Send one WhatsApp message. Receive a draft in about a day.</h2>
+    <p data-aos="fade-up" class="mx-auto mt-4 max-w-xl text-dim">Tell us what your business does and where you work. We will take it from there.</p>
+    <a data-aos="fade-up" data-wa="Hi Kayaframe, I'm a [your trade] in [your area]. I'd like a website." href="https://wa.me/27XXXXXXXXX" class="btn btn-gold mt-8 !px-9 !py-4 text-lg">Message us on WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="overflow-hidden border-t border-line/70 pb-20 md:pb-0">
+  <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 pt-8 text-sm text-dim sm:flex-row sm:justify-between">
+    <p>&copy; <span id="yr">2026</span> Kayaframe.</p>
+    <p>Web development solutions specializing in website design.</p>
+  </div>
+  <div class="relative z-20 mx-auto flex max-w-6xl flex-wrap gap-x-6 gap-y-2 px-5 pt-3 text-sm text-dim">
+    <a href="#d-privacy" data-open="d-privacy" class="underline decoration-line underline-offset-4 hover:text-mist hover:decoration-mist">Privacy Policy</a><a href="#d-terms" data-open="d-terms" class="underline decoration-line underline-offset-4 hover:text-mist hover:decoration-mist">Terms and Conditions</a><a href="#d-cookies" data-open="d-cookies" class="underline decoration-line underline-offset-4 hover:text-mist hover:decoration-mist">Cookie Policy</a><button id="cc-open" class="underline decoration-line underline-offset-4 hover:text-mist hover:decoration-mist">Cookie settings</button><a href="mailto:kayaframe.studio@gmail.com" class="underline decoration-line underline-offset-4 hover:text-mist hover:decoration-mist">kayaframe.studio@gmail.com</a><a data-wa="Hi Kayaframe, I'd like a website for my business." href="https://wa.me/27752967074" class="underline decoration-line underline-offset-4 hover:text-mist hover:decoration-mist">WhatsApp +27 75 296 7074</a>
+  </div>
+  <p class="wordmark pointer-events-none mt-10 select-none text-center font-serif !text-[21vw] text-raise" aria-hidden="true">Kayaframe</p>
+</footer>
+
+<div class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-ink/95 p-3 backdrop-blur md:hidden">
+  <a data-wa="Hi Kayaframe, I'd like a website for my business." href="https://wa.me/27XXXXXXXXX" class="btn btn-gold w-full">Get a quote on WhatsApp</a>
+</div>
+
+<div id="cc" role="dialog" aria-label="Cookie notice" class="hidden fixed bottom-[4.75rem] left-3 right-3 z-50 rounded-2xl border border-line bg-ink p-4 shadow-2xl shadow-charcoal/20 md:bottom-5 md:left-5 md:right-auto md:max-w-sm">
+<p class="font-display font-bold">Cookies and privacy</p>
+<p class="mt-1 text-sm text-dim">We don't use advertising or tracking cookies. We only remember your choice here. Fonts and scripts load from third-party providers, who can see your IP address. <button data-open="d-cookies" class="underline hover:text-mist">Cookie policy</button></p>
+<div class="mt-4 flex gap-2"><button id="cc-all" class="btn btn-gold !px-5 !py-2.5 text-sm">Accept</button><button id="cc-min" class="btn btn-ghost !px-5 !py-2.5 text-sm">Essential only</button></div></div><dialog id="d-terms" class="legal-d m-auto w-[min(92vw,720px)] max-h-[86vh] rounded-3xl border border-line bg-ink p-0 text-mist backdrop:bg-black/50">
+<div class="flex items-center justify-between border-b border-line px-6 py-4"><h2 class="font-serif text-2xl">Terms and Conditions</h2><button data-close aria-label="Close" class="rounded-full border border-line p-2 hover:bg-panel"><i data-lucide="x" class="h-4 w-4"></i></button></div>
+<div data-lenis-prevent class="legal max-h-[calc(86vh-72px)] overflow-y-auto px-6 pb-8 pt-4"><p>Last updated: 8 December 2026. These Terms govern all services supplied by <span class="ph" data-biz="name">[Your full legal name or company name]</span>, trading as Kayaframe ("Kayaframe", "we", "us"), to the person or business that engages us ("you" or "the Client"), and your use of this website. By paying a deposit, accepting a quote in writing (including on WhatsApp or by email) or using this website, you agree to these Terms. We have written them in plain language. If anything is unclear, ask us before you accept.</p><h3>1. Who we are</h3><p><span class="ph" data-biz="name">[Your full legal name or company name]</span>, a natural person trading as Kayaframe. Kayaframe is a trading name and is not a registered company or separate legal entity, so you contract with the individual named here. Registration number: <span class="ph" data-biz="reg">[Registration number, if any]</span>. Address: <span class="ph" data-biz="address">[Physical address, Pretoria, Gauteng]</span>. Email: <span class="ph" data-biz="email">[Your email address]</span>.</p><h3>2. The Services</h3><p>We build a custom, mobile-first one-page website for you as described in your quote and on this website, including WhatsApp quote routing, .co.za domain registration and DNS setup, HTTPS/SSL through the hosting provider, a link to your Google Business Profile, and a first draft in about 24 hours (the "Services"). Anything not listed is outside the scope of the Services and will be quoted separately.</p><h3>3. Fees and payment</h3><p>The fee is R2,500, once-off. <span class="ph" data-biz="vat">[state whether prices include or exclude VAT]</span> A deposit of 50% is payable before we start work, and the 50% balance is payable on your approval and before the website goes live. Payment is by EFT, with proof of payment sent to us.</p><p>Overdue amounts bear interest at 2% above the prime lending rate, calculated daily, and you will pay our reasonable collection costs, including legal costs on the attorney-and-client scale. Until you have paid in full, we may withhold publication, DNS handover and delivery of files, and may take down a website that is already live. Third-party charges (such as domain renewals) are for your account at cost.</p><h3>4. Timelines</h3><p>All timelines are estimates and not guarantees. "About 24 hours" refers to delivery of the first draft, counted from our receipt of your deposit and all content we need. The clock pauses while we wait for you. We are not responsible for delays caused by registries, DNS propagation, hosting or other third parties.</p><h3>5. Your responsibilities</h3><p>You must give us accurate content, photos and logos on time, and check all details (names, numbers, prices, areas and claims) before approving. You warrant that you own or are licensed to use everything you give us.</p><p>You alone are responsible for ensuring that your content, claims, products and services comply with all applicable laws and industry rules, including advertising, consumer protection and any rules specific to your products. We do not give legal or regulatory advice.</p><h3>6. Revisions and approval</h3><p>Two rounds of revisions are included before go-live. Each round must be sent as one consolidated list. Further changes are quoted separately. If we receive no written feedback within 5 business days of delivering a draft, the draft is deemed approved, the balance falls due and we may publish the website.</p><h3>7. After launch</h3><p>We do not provide hosting management, maintenance, SEO or content updates after launch unless agreed in writing. Changes after launch are quoted separately: small edits at a flat fee confirmed before we start, larger additions per quote, and a redesign or rebuild as a new project. Nothing starts until you agree the price.</p><h3>8. Domain, hosting and third parties</h3><p>Your domain is registered in your name. You are responsible for renewing it, and the renewal fee is passed on at cost. We may remind you, but a lapsed domain is your responsibility. Registrars, hosting providers, WhatsApp, Google and other third-party platforms are governed by their own terms. We do not control them and are not liable for their outages, changes or decisions, and we do not guarantee uptime.</p><h3>9. Intellectual property</h3><p>On full payment, you own the final custom design and the content you supplied. We keep ownership of our tools, code, templates, methods and any pre-existing material, and grant you a non-exclusive, perpetual licence to use them as part of your website. Third-party components, such as fonts and libraries, stay under their own licences. Until full payment, all rights remain ours and you have no licence to use the work. We may show the finished website, and your name and logo, in our portfolio and marketing unless you object in writing.</p><h3>10. No guarantee of results</h3><p>We do not promise search rankings, traffic, enquiries, sales or revenue. Results depend on factors outside our control, such as competition, your pricing and your response times.</p><h3>11. Cancellation and refunds</h3><p>The deposit reserves our time and pays for work begun, and is non-refundable once work has started, to the extent the law allows. If you cancel after work has started, you pay for the work done up to cancellation, which will not be less than the deposit, and we will hand over completed work only once paid. If we cancel before starting work, we will refund your deposit.</p><p>Either party may cancel if the other commits a material breach and does not remedy it within 7 days of written notice. We may suspend or end the Services immediately if you supply unlawful or infringing content or abuse us. You agree that work begins as soon as the deposit is paid, and you consent to this to the extent that any statutory cooling-off period would otherwise apply.</p><h3>12. Limitation of liability</h3><p>We perform the Services with reasonable skill and care. To the maximum extent the law allows, we give no other warranties, and our total liability for any claim is limited to the fees you paid us for the Services in question. We are not liable for indirect or consequential loss, or for loss of profit, revenue, data, goodwill or business interruption, or for the acts or failures of third parties. Nothing in these Terms excludes liability that the law does not allow us to exclude, including for gross negligence or intentional misconduct.</p><h3>13. Indemnity</h3><p>You indemnify us against all claims, losses and costs, including legal costs on the attorney-and-client scale, arising from your content, your instructions or your breach of these Terms.</p><h3>14. Confidentiality and force majeure</h3><p>Each party will keep the other's non-public information confidential. Neither party is liable for delay or failure caused by events beyond its reasonable control, including load-shedding, power or internet failure, third-party outages, strikes, natural disasters or government action.</p><h3>15. Using this website</h3><p>This website is for general information only and is not professional advice. The demo site is an example. You may not copy, scrape, interfere with or unlawfully use this website. Its content and branding belong to us. Links to third-party sites are not endorsements, and we may change this website at any time.</p><h3>16. Privacy</h3><p>Our Privacy Policy and Cookie Policy form part of these Terms.</p><h3>17. General</h3><p>These Terms are the whole agreement. Changes must be in writing, and a confirmation on WhatsApp or by email counts as writing. Failing to enforce a right is not a waiver of it. If a provision is unenforceable, the rest remains in force and the provision is limited to the extent necessary. We may cede our rights, including to any company or other entity we later establish to carry on the business. Electronic communications and acceptance are legally binding. Notices may be sent to the email address or WhatsApp number each party last used. South African law governs these Terms, and the courts in Pretoria, Gauteng have jurisdiction. If you are a consumer, nothing here limits your rights under the Consumer Protection Act, including your right to approach the National Consumer Commission or the Consumer Tribunal. We may update these Terms for future engagements, and an existing agreement changes only with your consent.</p></div></dialog><dialog id="d-privacy" class="legal-d m-auto w-[min(92vw,720px)] max-h-[86vh] rounded-3xl border border-line bg-ink p-0 text-mist backdrop:bg-black/50">
+<div class="flex items-center justify-between border-b border-line px-6 py-4"><h2 class="font-serif text-2xl">Privacy Policy</h2><button data-close aria-label="Close" class="rounded-full border border-line p-2 hover:bg-panel"><i data-lucide="x" class="h-4 w-4"></i></button></div>
+<div data-lenis-prevent class="legal max-h-[calc(86vh-72px)] overflow-y-auto px-6 pb-8 pt-4"><p>Last updated: 8 December 2026. <span class="ph" data-biz="name">[Your full legal name or company name]</span>, trading as Kayaframe, is the responsible party for personal information under the Protection of Personal Information Act 4 of 2013 (POPIA). Contact and Information Officer: <span class="ph" data-biz="email">[Your email address]</span>. Address: <span class="ph" data-biz="address">[Physical address, Pretoria, Gauteng]</span>.</p><h3>What we collect</h3><p>When you message us on WhatsApp or email: your name, phone number, email address and what you tell us. When you become a client: business details, content, photos and logos you supply, and invoicing and payment records. We do not collect card details. The website has no accounts or forms. Technical data, such as your IP address and device type, is processed by the services that deliver the site.</p><h3>Why we use it</h3><p>To answer enquiries, quote, build and deliver your website, invoice and collect payment, and meet legal and tax obligations. We rely on your consent, the performance of a contract with you, our legitimate interests and legal obligations. We send marketing only to existing clients or people who have asked for it, and you can opt out at any time.</p><h3>Who we share it with</h3><p>Only service providers we need to run the business: WhatsApp (Meta), hosting and DNS providers such as Cloudflare, domain registrars, Google (including Google Fonts), the CDNs that deliver site scripts, our bank and our accountant. Some are outside South Africa, so your information may be transferred across borders. We take reasonable steps to ensure that it is protected. We do not sell personal information.</p><h3>Keeping it safe</h3><p>We use reasonable technical and organisational safeguards. No system is completely secure, and we will notify you and the Information Regulator of a breach where the law requires.</p><h3>How long we keep it</h3><p>Only as long as needed for the purposes above or as the law requires. Financial records are generally kept for at least 5 years.</p><h3>Your rights</h3><p>You may ask to access, correct or delete your personal information, object to its processing or withdraw your consent, by emailing <span class="ph" data-biz="email">[Your email address]</span>. You may also complain to the Information Regulator at inforegulator.org.za.</p><h3>Client websites</h3><p>For your customers' enquiries received through your website, you are the responsible party and we do not receive them. You must provide your own privacy notice where the law requires one.</p><h3>Children and changes</h3><p>Our services are not aimed at anyone under 18. We may update this policy and will post the new date above.</p></div></dialog><dialog id="d-cookies" class="legal-d m-auto w-[min(92vw,720px)] max-h-[86vh] rounded-3xl border border-line bg-ink p-0 text-mist backdrop:bg-black/50">
+<div class="flex items-center justify-between border-b border-line px-6 py-4"><h2 class="font-serif text-2xl">Cookie Policy</h2><button data-close aria-label="Close" class="rounded-full border border-line p-2 hover:bg-panel"><i data-lucide="x" class="h-4 w-4"></i></button></div>
+<div data-lenis-prevent class="legal max-h-[calc(86vh-72px)] overflow-y-auto px-6 pb-8 pt-4"><p>Last updated: 8 December 2026.</p><h3>What we use</h3><p>We do not set advertising or tracking cookies. Our only browser storage is a small item that remembers your choice on the cookie notice.</p><h3>Third-party services</h3><p>To display this page, your browser loads fonts and scripts from providers such as Google Fonts, jsDelivr, unpkg and Tailwind's CDN, which can see your IP address and device information under their own privacy policies. If you tap "Load live preview", the demo site is loaded from Cloudflare Pages.</p><h3>Your choices</h3><p>Use "Accept" or "Essential only" on the notice. If we add optional analytics in future, it will run only if you accepted. You can reopen the notice with "Cookie settings" in the footer, and clear stored data in your browser settings.</p></div></dialog>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script>
+  // Put your number here ONCE: country code, no + or spaces (e.g. 27821234567)
+  const WA_NUMBER = "27752967074";
+  let DEMO_URL = "samples/panelbeater.html";
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let lenis = null;
+
+  document.querySelectorAll("[data-wa]").forEach(a => {
+    a.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(a.dataset.wa);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  if (window.lucide) lucide.createIcons();
+
+  if (window.AOS) AOS.init({ once: true, duration: 650, easing: "ease-out-cubic", offset: 60, disable: reduce });
+  else document.querySelectorAll("[data-aos]").forEach(el => el.removeAttribute("data-aos"));
+
+  if (!reduce && window.Lenis) {
+    lenis = new Lenis({ duration: 1.1 });
+    const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => {
+      const id = a.getAttribute("href");
+      if (id.length > 1 && document.querySelector(id)) { e.preventDefault(); lenis.scrollTo(id, { offset: -72 }); }
+    }));
+  }
+
+  document.querySelectorAll(".acc-btn").forEach(b => b.addEventListener("click", () => {
+    const open = b.getAttribute("aria-expanded") === "true";
+    b.setAttribute("aria-expanded", String(!open));
+    document.getElementById(b.getAttribute("aria-controls")).classList.toggle("open", !open);
+  }));
+
+  const device = document.getElementById("device"), frame = document.getElementById("frame"), ph = document.getElementById("ph");
+  document.getElementById("load").addEventListener("click", () => { frame.src = DEMO_URL; frame.classList.remove("hidden"); ph.classList.add("hidden"); });
+  const devBtns = document.querySelectorAll(".dev");
+  const paint = () => devBtns.forEach(b => {
+    const on = b.getAttribute("aria-pressed") === "true";
+    b.classList.toggle("bg-charcoal", on); b.classList.toggle("text-white", on); b.classList.toggle("border-charcoal", on);
+  });
+  devBtns.forEach(b => b.addEventListener("click", () => {
+    devBtns.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    device.style.maxWidth = b.dataset.dev === "phone" ? "375px" : "100%";
+    paint();
+  }));
+  paint();
+
+  // Sample switcher
+  const smpBtns = document.querySelectorAll(".smp"), host = document.getElementById("demoHost"), openA = document.getElementById("demoOpen"), phTitle = document.getElementById("phTitle");
+  const paintS = () => smpBtns.forEach(b => {
+    const on = b.getAttribute("aria-pressed") === "true";
+    b.classList.toggle("bg-charcoal", on); b.classList.toggle("text-white", on); b.classList.toggle("border-charcoal", on);
+  });
+  const pick = b => {
+    DEMO_URL = b.dataset.smp;
+    smpBtns.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    paintS();
+    const u = new URL(DEMO_URL, location.href);
+    host.textContent = u.host ? u.host + (u.pathname === "/" ? "" : u.pathname) : DEMO_URL;
+    openA.href = DEMO_URL;
+    phTitle.textContent = b.dataset.name + " sample";
+    if (!frame.classList.contains("hidden")) frame.src = DEMO_URL;
+  };
+  smpBtns.forEach(b => b.addEventListener("click", () => pick(b)));
+  pick(smpBtns[0]);
+
+  // Business details used in the legal pages. Fill these in once; highlighted placeholders disappear.
+  const BIZ = { name: "Chikondi Mbewe", reg: "None (an individual trading under the name Kayaframe; not yet a registered company)", email: "kayaframe.studio@gmail.com", address: "Digital business, based in Pretoria, Gauteng", vat: "" };
+  document.querySelectorAll("[data-biz]").forEach(el => { const v = BIZ[el.dataset.biz]; if (v) { el.textContent = v; el.classList.remove("ph"); } });
+
+  // Legal dialogs
+  document.querySelectorAll("[data-open]").forEach(b => b.addEventListener("click", e => { e.preventDefault(); const d = document.getElementById(b.dataset.open); if (typeof d.showModal === "function") d.showModal(); else d.setAttribute("open", ""); lenis && lenis.stop(); }));
+  document.querySelectorAll("dialog.legal-d").forEach(d => {
+    d.addEventListener("close", () => lenis && lenis.start());
+    d.addEventListener("click", e => { if (e.target === d) d.close(); });
+    d.querySelector("[data-close]").addEventListener("click", () => d.close());
+  });
+
+  // Cookie notice
+  const cc = document.getElementById("cc");
+  const getC = () => { try { return localStorage.getItem("kf-consent"); } catch (e) { return null; } };
+  const applyC = v => { if (v === "all") { /* load optional analytics here, only after consent */ } };
+  const setC = v => { try { localStorage.setItem("kf-consent", v); } catch (e) {} cc.classList.add("hidden"); applyC(v); };
+  if (!getC()) cc.classList.remove("hidden"); else applyC(getC());
+  document.getElementById("cc-all").addEventListener("click", () => setC("all"));
+  document.getElementById("cc-min").addEventListener("click", () => setC("essential"));
+  document.getElementById("cc-open").addEventListener("click", () => cc.classList.remove("hidden"));
+
+  // Quote builder: builds a pre-written WhatsApp message from taps. Nothing is stored or sent anywhere except WhatsApp.
+  (() => {
+    const OPT = {
+      trade: [["Solar installer","I'm a solar installer"],["Fencing and palisade","I do fencing and palisade work"],["HVAC technician","I'm an HVAC technician"],["Borehole driller","I'm a borehole driller"],["Electrician","I'm an electrician"],["Plumber","I'm a plumber"],["Workshop","I run a workshop"],["Clinic","I run a clinic"],["Shop","I run a shop"],["Something else","I run a small business"]],
+      area: [["Pretoria","Pretoria"],["Centurion","Centurion"],["Johannesburg","Johannesburg"],["Sandton","Sandton"],["Midrand","Midrand"],["East Rand","the East Rand"],["West Rand","the West Rand"],["Elsewhere in Gauteng","Gauteng"]],
+      need: [["A brand-new website","I'd like a brand-new website."],["Improve my current site","I'd like to improve my current website."],["Just a few questions","I have a few questions first."]]
+    };
+    const st = { trade: "", area: "", need: "", name: "" };
+    const prev = document.getElementById("qprev"), send = document.getElementById("qsend");
+    const build = () => {
+      const p = ["Hi Kayaframe" + (st.name ? ", I'm " + st.name : "") + "."];
+      if (st.trade) p.push(st.trade + (st.area ? " in " + st.area : "") + ".");
+      else if (st.area) p.push("I'm in " + st.area + ".");
+      if (st.need) p.push(st.need);
+      p.push("Can you send me the next steps?");
+      return p.join(" ");
+    };
+    const update = () => {
+      const any = st.trade || st.area || st.need || st.name;
+      prev.textContent = any ? build() : "Your message will appear here as you choose.";
+      prev.style.opacity = any ? 1 : 0.55;
+      const ok = !!st.trade;
+      send.href = ok ? "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(build()) : "#quote";
+      if (ok) { send.target = "_blank"; send.rel = "noopener"; } else { send.removeAttribute("target"); }
+      send.setAttribute("aria-disabled", String(!ok));
+      send.classList.toggle("opacity-50", !ok); send.classList.toggle("pointer-events-none", !ok);
+    };
+    document.querySelectorAll("[data-q]").forEach((box, i) => {
+      const key = box.dataset.q;
+      OPT[key].forEach(([label, phrase]) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "chip"; b.textContent = label; b.setAttribute("aria-pressed", "false");
+        b.addEventListener("click", () => {
+          const on = b.getAttribute("aria-pressed") === "true";
+          box.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "false"));
+          b.setAttribute("aria-pressed", String(!on)); st[key] = on ? "" : phrase;
+          if (!on) { const nx = document.querySelector('[data-step="' + (i + 2) + '"]'); nx && nx.classList.add("show"); }
+          update();
+        });
+        box.appendChild(b);
+      });
+    });
+    document.getElementById("qname").addEventListener("input", e => { st.name = e.target.value.trim().replace(/\s+/g, " ").slice(0, 40); update(); });
+    document.getElementById("qreset").addEventListener("click", () => {
+      Object.keys(st).forEach(k => st[k] = ""); document.getElementById("qname").value = "";
+      document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "false"));
+      document.querySelectorAll('.step:not([data-step="1"])').forEach(x => x.classList.remove("show")); update();
+    });
+    send.addEventListener("click", e => { if (send.getAttribute("aria-disabled") === "true") e.preventDefault(); });
+    update();
+  })();
+</script>
+</body>
+</html>
